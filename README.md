@@ -20,11 +20,11 @@ Assuming you've already done [preparation](#preparation).
 
 **Fedora**: sudo dnf install git -y
 
-2. Download the release files (.bash files): [Releases](https://github.com/Placewith5s/fast-root/releases)
+2. Download the release zip: [Releases](https://github.com/Placewith5s/fast-root/releases)
 
-3. Run Git Bash as user and go to the download folder:
+3. Run Git Bash as user and go to the Fast Root folder:
 ```sh
-cd Downloads
+cd Downloads/"Fast Root"
 ```
 
 4. Run the program on Git Bash:
